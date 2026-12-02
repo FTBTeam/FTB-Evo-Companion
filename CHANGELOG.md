@@ -1,5 +1,38 @@
 # Changelog
 
+## [26.1.2.33]
+
+### Added
+
+- Added JEI category for Hostile Neural Networks Data Center, shows the model and the output
+
+### Fixed
+
+- Data Center screen showing empty slots for drops that exceeded the items max stack size
+
+## [26.1.2.32]
+
+### Fixed
+
+- Server crash when a pipe, a neighbouring block or the Vat itself read the fluid tanks of an Ender IO Vat (FTBTeam/FTB-Modpack-Issues#14093)
+
+## [26.1.2.31]
+
+### Changed
+
+- Faster world loading and resource reloads
+- Advanced Loot Info no longer delays server start or `/reload`
+
+### Fixed
+
+- Client crash when opening the output side config of an Advanced AE machine next to an Oritech Portable Tank (pedroksl/AE2AddonLib#7)
+
+## [26.1.2.30]
+
+### Fixed
+
+- Crash with Sophisticated Core 1.5.39, which moved the Tank Upgrade's Experience Bottle handling to a new class. The XP fluid unification follows it there, so bottles filled from or emptied into a Tank Upgrade still use the pack's single XP fluid
+
 ## [26.1.2.29]
 
 ### Fixed
