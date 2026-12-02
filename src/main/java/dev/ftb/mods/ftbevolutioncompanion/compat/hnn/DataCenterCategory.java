@@ -20,8 +20,9 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.util.Mth;
 import net.minecraft.world.item.ItemStack;
 
-//Adds a custom recipe category for Hostile Neural Networks Data Center, this is a requested feature found below and will be removed if HNN implements there own version
-//https://github.com/Shadows-of-Fire/Hostile-Neural-Networks/issues/148
+// Adds a custom recipe category for Hostile Neural Networks Data Center, this is a requested feature found below and
+// will be removed if HNN implements there own version
+// https://github.com/Shadows-of-Fire/Hostile-Neural-Networks/issues/148
 
 public class DataCenterCategory implements IRecipeCategory<DataCenterRecipe> {
 

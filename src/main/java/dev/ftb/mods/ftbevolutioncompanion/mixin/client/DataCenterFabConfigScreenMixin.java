@@ -14,8 +14,8 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 @Mixin(targets = "dev.shadowsoffire.hostilenetworks.gui.DataCenterFabConfigScreen")
 public abstract class DataCenterFabConfigScreenMixin {
 
-    //This fixes a current issue with the Data Center not showing certain items, below is a link to the issue for this
-    //https://github.com/Shadows-of-Fire/Hostile-Neural-Networks/issues/149
+    // This fixes a current issue with the Data Center not showing certain items, below is a link to the issue for this
+    // https://github.com/Shadows-of-Fire/Hostile-Neural-Networks/issues/149
 
     @Redirect(
             method = {"renderHoverTooltip", "mouseClicked", "renderBg"},
