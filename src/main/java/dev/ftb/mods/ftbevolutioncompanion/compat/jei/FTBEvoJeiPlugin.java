@@ -3,8 +3,13 @@ package dev.ftb.mods.ftbevolutioncompanion.compat.jei;
 import dev.ftb.mods.ftbevolutioncompanion.FTBEvolutionCompanion;
 import dev.ftb.mods.ftbevolutioncompanion.client.FabricatorClient;
 import dev.ftb.mods.ftbevolutioncompanion.client.FabricatorScreen;
+import dev.ftb.mods.ftbevolutioncompanion.compat.hnn.DataCenterCategory;
+import dev.ftb.mods.ftbevolutioncompanion.compat.hnn.DataCenterRecipe;
 import dev.ftb.mods.ftbevolutioncompanion.fabricator.FabricatorRegistry;
 import dev.ftb.mods.ftbevolutioncompanion.simplywinged.ParagliderWings;
+import dev.shadowsoffire.hostilenetworks.Hostile;
+import dev.shadowsoffire.hostilenetworks.data.DataModel;
+import dev.shadowsoffire.hostilenetworks.data.DataModelRegistry;
 import java.util.ArrayList;
 import java.util.List;
 import mezz.jei.api.IModPlugin;
@@ -54,7 +59,17 @@ public class FTBEvoJeiPlugin implements IModPlugin {
 
     @Override
     public void registerRecipes(IRecipeRegistration registration) {
+
         registration.addRecipes(FabricatorCategory.TYPE, FabricatorClient.recipes());
+
+        List<DataCenterRecipe> dataCenterRecipes = new ArrayList<>();
+        for (DataModel dm : DataModelRegistry.INSTANCE.getValues()) {
+            for (int i = 0; i < dm.fabDrops().size(); i++) {
+                dataCenterRecipes.add(new DataCenterRecipe(dm, i));
+            }
+        }
+        registration.addRecipes(DataCenterCategory.TYPE, dataCenterRecipes);
+
         if (!ModList.get().isLoaded(SIMPLY_WINGED)) {
             return;
         }
@@ -94,6 +109,9 @@ public class FTBEvoJeiPlugin implements IModPlugin {
     public void registerCategories(IRecipeCategoryRegistration registration) {
         registration.addRecipeCategories(
                 new FabricatorCategory(registration.getJeiHelpers().getGuiHelper()));
+
+        registration.addRecipeCategories(
+                new DataCenterCategory(registration.getJeiHelpers().getGuiHelper()));
     }
 
     @Override
@@ -104,6 +122,8 @@ public class FTBEvoJeiPlugin implements IModPlugin {
                 .getRecipeType(SOUL_EXTRACTOR)
                 .ifPresent(type -> registration.addCraftingStation(
                         type, new ItemStack(BuiltInRegistries.ITEM.getValue(SOUL_JAR))));
+
+        registration.addCraftingStation(DataCenterCategory.TYPE, new ItemStack(Hostile.Blocks.DATA_CENTER.value()));
     }
 
     @Override

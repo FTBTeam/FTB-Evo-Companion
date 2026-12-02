@@ -1,5 +1,15 @@
 # Changelog
 
+## [26.1.2.33]
+
+### Added
+
+- Added JEI category for Hostile Neural Networks Data Center, shows the model and the output
+
+### Fixed
+
+- Data Center screen showing empty slots for drops that exceeded the items max stack size
+
 ## [26.1.2.32]
 
 ### Fixed

@@ -56,11 +56,6 @@ neoForge {
 			type = "gameTestServer"
 			systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
 		}
-
-		data {
-			data()
-			programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
-		}
 	}
 
 	mods {
@@ -195,6 +190,7 @@ dependencies {
 	compileOnly "curse.maven:agritech-evolved-1287394:${agritechevolved_curse_file_id}"
 	compileOnly "curse.maven:iron-jetpacks-284497:${ironjetpacks_curse_file_id}"
 	compileOnly "curse.maven:hephaestus-tools-1725286:${hephaestus_tools_curse_file_id}"
+	compileOnly "curse.maven:hostile-neural-networks-552574:${hnn_curse_file_id}"
 	compileOnly "me.shedaniel.cloth:cloth-config-neoforge:${cloth_config_version}"
 }
 
