@@ -2,8 +2,8 @@ package dev.ftb.mods.ftbevolutioncompanion.magic.hedgecraft.client;
 
 import dev.ftb.mods.ftbevolutioncompanion.magic.MagicRegistry;
 import dev.ftb.mods.ftbevolutioncompanion.magic.hedgecraft.CovenMagic;
-import dev.sterner.witchery.content.item.WitcheryPotionIngredient;
 import dev.sterner.witchery.content.item.WitcheryPotionItem;
+import dev.sterner.witchery.core.api.potion.WitcheryPotionIngredient;
 import java.util.List;
 import net.minecraft.client.Minecraft;
 
