@@ -2,9 +2,12 @@ package dev.ftb.mods.ftbevolutioncompanion.magic.hedgecraft;
 
 import dev.ftb.mods.ftbevolutioncompanion.config.CompanionConfig;
 import dev.ftb.mods.ftbevolutioncompanion.magic.MagicRegistry;
+import dev.ftb.mods.ftbevolutioncompanion.magic.hedgecraft.client.CovenMagicClient;
 import dev.sterner.witchery.content.block.ritual.GoldenRitualChalkBlockEntity;
-import dev.sterner.witchery.content.item.WitcheryPotionIngredient;
 import dev.sterner.witchery.core.api.SymbologySpell;
+import dev.sterner.witchery.core.api.event.BrewEvent;
+import dev.sterner.witchery.core.api.potion.WitcheryPotionIngredient;
+import dev.sterner.witchery.feature.ritual.ActiveRitual;
 import java.util.Locale;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
@@ -14,6 +17,7 @@ import net.minecraft.server.players.PlayerList;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
+import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.event.server.ServerStoppedEvent;
 
 public final class CovenMagic {
@@ -53,7 +57,7 @@ public final class CovenMagic {
     private static double altarEfficiency(GoldenRitualChalkBlockEntity rite) {
         Player starter = RITE_STARTER.get();
         Player owner = starter != null ? starter : onlineOwner(rite);
-        String key = ownerKey(owner != null ? owner.getGameProfile().name() : rite.getOwnerName());
+        String key = ownerKey(owner != null ? owner.getGameProfile().name() : ownerName(rite));
         if (owner != null) {
             double efficiency = MagicRegistry.value(owner, MagicRegistry.WITCHERY_ALTAR_EFFICIENCY);
             if (key != null) {
@@ -71,25 +75,55 @@ public final class CovenMagic {
         return name == null || name.isEmpty() ? null : name.toLowerCase(Locale.ROOT);
     }
 
+    private static String ownerName(GoldenRitualChalkBlockEntity rite) {
+        for (ActiveRitual ritual : rite.activeRituals()) {
+            String name = ritual.getOwnerName();
+            if (name != null && !name.isEmpty()) {
+                return name;
+            }
+        }
+        return null;
+    }
+
     public static ServerPlayer onlineOwner(GoldenRitualChalkBlockEntity rite) {
-        if (!(rite.getLevel() instanceof ServerLevel level)) {
+        for (ActiveRitual ritual : rite.activeRituals()) {
+            ServerPlayer owner = onlineOwner(ritual);
+            if (owner != null) {
+                return owner;
+            }
+        }
+        return null;
+    }
+
+    public static ServerPlayer onlineOwner(ActiveRitual ritual) {
+        if (!(ritual.getLevel() instanceof ServerLevel level)) {
             return null;
         }
         PlayerList players = level.getServer().getPlayerList();
-        Player stored = rite.getOwnerNotStored();
+        Player stored = ritual.getOwnerNotStored();
         ServerPlayer online = stored == null ? null : players.getPlayer(stored.getUUID());
         if (online != null) {
             return online;
         }
-        String name = rite.getOwnerName();
+        String name = ritual.getOwnerName();
         return name == null || name.isEmpty() ? null : players.getPlayerByName(name);
     }
 
-    public static void awardRite(GoldenRitualChalkBlockEntity rite) {
-        ServerPlayer owner = onlineOwner(rite);
+    public static void awardRite(ActiveRitual ritual) {
+        ServerPlayer owner = onlineOwner(ritual);
         if (owner != null) {
             MagicRegistry.award(owner, MagicRegistry.RITES_PERFORMED);
         }
+    }
+
+    public static void onBrewModifier(BrewEvent.Modifier event) {
+        if (event.getSource() == BrewEvent.Source.TOOLTIP) {
+            if (FMLEnvironment.getDist().isClient()) {
+                event.setModifier(CovenMagicClient.brewModifier(event.getIngredients(), event.getModifier()));
+            }
+            return;
+        }
+        event.setModifier(brewModifier(event.getUser(), event.getModifier()));
     }
 
     public static int infusionGain(Player player, int amount) {
