@@ -1,5 +1,11 @@
 # Changelog
 
+## [26.1.2.35]
+
+### Fixed
+
+- Pulling FE out of an ME Interface or Pattern Provider with an Induction Card deleting its items and fluids (FTBTeam/FTB-Modpack-Issues#14096)
+
 ## [26.1.2.34]
 
 ### Fixed
