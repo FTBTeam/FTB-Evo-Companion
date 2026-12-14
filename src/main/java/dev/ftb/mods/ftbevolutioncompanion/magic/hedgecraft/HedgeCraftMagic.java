@@ -9,6 +9,7 @@ public final class HedgeCraftMagic {
 
     public static void register(IEventBus modBus) {
         NeoForge.EVENT_BUS.addListener(CovenMagic::onServerStopped);
+        NeoForge.EVENT_BUS.addListener(CovenMagic::onBrewModifier);
     }
 
     static int wholeLevels(double value) {

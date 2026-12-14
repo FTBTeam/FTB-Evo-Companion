@@ -13,7 +13,7 @@ public abstract class WitcheryAbilityCooldownMixin {
     @ModifyExpressionValue(
             method =
                     "startCooldown(Lnet/minecraft/world/entity/player/Player;Ldev/sterner/witchery/core/api/IAbility;)V",
-            at = @At(value = "INVOKE", target = "Ldev/sterner/witchery/core/api/IAbility;getCooldown()I"))
+            at = @At(value = "INVOKE", target = "Ldev/sterner/witchery/core/api/IAbility;getCooldown()I", ordinal = 1))
     private int ftbevo$shorterCooldown(int cooldown, Player player, IAbility ability) {
         return HemomancyHooks.abilityCooldown(cooldown, player);
     }

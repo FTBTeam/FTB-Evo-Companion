@@ -1,10 +1,17 @@
 # Changelog
 
+## [26.1.2.35]
+
+### Fixed
+
+- Pulling FE out of an ME Interface or Pattern Provider with an Induction Card deleting its items and fluids (FTBTeam/FTB-Modpack-Issues#14096)
+
 ## [26.1.2.34]
 
 ### Fixed
 
 - Ender IO Capacitor Banks creating power out of nothing when another block tested a transfer into them first, such as an Energy Meter feeding a conduit that also touches the bank
+- Pulling FE out of an ME Interface or Pattern Provider with an Induction Card deleting its items and fluids (FTBTeam/FTB-Modpack-Issues#14096)
 
 ## [26.1.2.33]
 
