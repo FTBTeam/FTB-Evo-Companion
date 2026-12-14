@@ -30,7 +30,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 public final class HephaestusTraits {
     private static final DeferredRegister<MapCodec<? extends ToolEffect>> EFFECT_TYPES =
-            DeferredRegister.create(EffectRegistries.EFFECT_TYPE_KEY, FTBEvolutionCompanion.MOD_ID);
+            DeferredRegister.create(EffectRegistries.EFFECTS.key(), FTBEvolutionCompanion.MOD_ID);
 
     private static final Identifier DEMONIC = Identifier.fromNamespaceAndPath(FTBEvolutionCompanion.MOD_ID, "demonic");
     private static final Identifier NAUTICAL =
