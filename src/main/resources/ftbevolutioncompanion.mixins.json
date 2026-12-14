@@ -23,6 +23,7 @@
     "DankAutoSortMixin",
     "DankInventoryAccessMixin",
     "DankInventoryTransactionMixin",
+    "EnderIOCapacitorBankTransactionMixin",
     "EnderIOEvolutionBatchInstallMixin",
     "EnderIOEvolutionEternalPowerRemovalMixin",
     "EnderIOEvolutionVatFluidAccessMixin",
