@@ -195,7 +195,6 @@
     "compat.dynamicresources.client.ModernFixBakedRegistryHashMapMixin",
     "compat.dynamicresources.client.ModernFixBlockStateModelMapMixin",
     "compat.evilcraft.client.VengeanceSpiritInnerRenderStateMixin",
-    "compat.extendedae.client.ExtendedAESetAmountTooltipMixin",
     "compat.hats.client.HatClientPacketsMixin",
     "compat.hedgecraft.client.RootsStaffTooltipMixin",
     "compat.hedgecraft.client.WitcheryPotionTooltipMixin",
