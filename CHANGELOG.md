@@ -5,6 +5,8 @@
 ### Fixed
 
 - Pulling FE out of an ME Interface or Pattern Provider with an Induction Card deleting its items and fluids (FTBTeam/FTB-Modpack-Issues#14096)
+- Fixed JEI not properly displaying VAT multipliers 
+- Fixed Dupe Bug with Evilcraft Eternal Water Block allowing infinite fluid other than water to export
 
 ## [26.1.2.34]
 
