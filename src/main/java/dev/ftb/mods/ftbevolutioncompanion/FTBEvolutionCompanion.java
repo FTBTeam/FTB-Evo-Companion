@@ -20,7 +20,6 @@ import dev.ftb.mods.ftbevolutioncompanion.client.SkillsKeys;
 import dev.ftb.mods.ftbevolutioncompanion.client.WingTooltips;
 import dev.ftb.mods.ftbevolutioncompanion.compat.apotheosis.ArmorySpawnerTiers;
 import dev.ftb.mods.ftbevolutioncompanion.compat.apotheosis.BossInvaderHandler;
-import dev.ftb.mods.ftbevolutioncompanion.compat.appflux.InductionCardEnergyFix;
 import dev.ftb.mods.ftbevolutioncompanion.compat.arsmagicalegacy.FallingStarCasterGuard;
 import dev.ftb.mods.ftbevolutioncompanion.compat.curios.CuriosReloadFix;
 import dev.ftb.mods.ftbevolutioncompanion.compat.gateways.TreasureGoblinEvent;
@@ -114,7 +113,6 @@ public class FTBEvolutionCompanion {
         NeoForge.EVENT_BUS.addListener(RiftArena::onSpawnPlacementCheck);
         NeoForge.EVENT_BUS.addListener(RecipeSyncTypes::onDatapackSync);
         StreamsRemoval.register(eventBus);
-        InductionCardEnergyFix.register(eventBus);
         NeoForge.EVENT_BUS.addListener(TreasureGoblinEvent::onDamage);
         NeoForge.EVENT_BUS.addListener(TreasureGoblinEvent::onWaveEntitySpawned);
         NeoForge.EVENT_BUS.addListener(TreasureGoblinEvent::onLivingDeath);
