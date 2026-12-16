@@ -192,6 +192,7 @@ dependencies {
 	compileOnly "curse.maven:hephaestus-tools-1725286:${hephaestus_tools_curse_file_id}"
 	compileOnly "curse.maven:titam-lib-1862541:${titamlib_curse_file_id}"
 	compileOnly "curse.maven:hostile-neural-networks-552574:${hnn_curse_file_id}"
+	compileOnly "curse.maven:mahou-tsukai-342543:${mahoutsukai_curse_file_id}"
 	compileOnly "me.shedaniel.cloth:cloth-config-neoforge:${cloth_config_version}"
 }
 
