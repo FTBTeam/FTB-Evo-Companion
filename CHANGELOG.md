@@ -5,6 +5,7 @@
 ### Fixed
 
 - Apothic Spawners' Initial Health stat having no effect, because Natural Sizes healed every newly spawned mob to full health
+- Removed AE2WTLib Mixin - No Longer Needed 
 
 ## [26.1.2.36]
 
