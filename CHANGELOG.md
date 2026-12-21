@@ -1,5 +1,11 @@
 # Changelog
 
+## [26.1.2.37]
+
+### Fixed
+
+- Apothic Spawners' Initial Health stat having no effect, because Natural Sizes healed every newly spawned mob to full health
+
 ## [26.1.2.36]
 
 ### Added

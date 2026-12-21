@@ -143,6 +143,7 @@
     "compat.mahoutsukai.MahoujinRecipeRegistrarMixin",
     "compat.mahoutsukai.SpellPageRecipeMixin",
     "compat.mffs.RemoteControllerUntrackedChunkMixin",
+    "compat.naturalsizes.NaturalSizesSpawnHealthMixin",
     "compat.nautec.AtlanteanRifleGunneryMixin",
     "compat.nautec.NautecLuckyZoneStatMixin",
     "compat.occultism.OccultismComparatorRoundTripMixin",
