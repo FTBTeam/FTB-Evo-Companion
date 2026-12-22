@@ -6,6 +6,7 @@
 
 - Apothic Spawners' Initial Health stat having no effect, because Natural Sizes healed every newly spawned mob to full health
 - Removed AE2WTLib Mixin - No Longer Needed 
+- Server crash when a LaserIO fluid inserter with a Count Filter pointed at a tank already holding more than the filter's amount (FTBTeam/FTB-Modpack-Issues#14352)
 
 ## [26.1.2.36]
 
