@@ -128,6 +128,7 @@
     "compat.ironjetpacks.JetpackTierIngredientDisplayMixin",
     "compat.justdirethings.ParadoxMachineGearStripMixin",
     "compat.justdirethings.PocketGeneratorSelfInsertMixin",
+    "compat.laserio.LaserNodeFluidCountFilterMixin",
     "compat.lootr.LootrInstanceTickMixin",
     "compat.ltxi.LTXIAuroraGunneryMixin",
     "compat.ltxi.LTXIDaybreakSeekingMixin",
