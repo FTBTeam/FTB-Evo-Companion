@@ -1,5 +1,11 @@
 # Changelog
 
+## [26.1.2.38]
+
+### Fixed
+
+- Laser IO count filter fix
+
 ## [26.1.2.37]
 
 ### Fixed
