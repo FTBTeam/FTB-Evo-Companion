@@ -29,6 +29,7 @@
     "EnderIOEvolutionVatFluidAccessMixin",
     "EnderIOFilterSlotPickupMixin",
     "EnderIOLimitedFilterCountMixin",
+    "EnderIOMeConduitUnloadedChunkMixin",
     "EnderIOWiredChargerWriteBackMixin",
     "EnderIOWirelessChargerWriteBackMixin",
     "EnderIOXpFluidMixin",
