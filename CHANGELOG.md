@@ -5,6 +5,7 @@
 ### Fixed
 
 - Mahou Tsukai's Strengthening permanently removing Unbreakable from items that were already unbreakable (FTBTeam/FTB-Modpack-Issues#14420)
+- Industrial Foregoing Hydroponic Bed not replanting crops (FTBTeam/FTB-Modpack-Issues#14400)
 
 ## [26.1.2.38]
 

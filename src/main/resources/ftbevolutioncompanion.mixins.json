@@ -123,6 +123,7 @@
     "compat.hostilenetworks.SimChamberMenuModeLockMixin",
     "compat.hostilenetworks.SimChamberTrainingOnlyMixin",
     "compat.iceandfire.DragonVariantLoadMixin",
+    "compat.industrialforegoing.HydroponicBedReplantMixin",
     "compat.industrialforegoing.MycelialReactorOutputMixin",
     "compat.ironfurnaces.IronFurnacesSplitComponentsMixin",
     "compat.ironjetpacks.JetpackTierIngredientDisplayMixin",
