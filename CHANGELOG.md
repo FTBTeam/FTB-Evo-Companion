@@ -27,6 +27,7 @@
 ### Added
 
 - Mahou Tsukai spells use custom catalysts for some recipes
+- 
 - Nerfed Mycelial Reactor output
 
 ## [26.1.2.35]
