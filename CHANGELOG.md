@@ -1,5 +1,11 @@
 # Changelog
 
+## [26.1.2.39]
+
+### Fixed
+
+- Mahou Tsukai's Strengthening permanently removing Unbreakable from items that were already unbreakable (FTBTeam/FTB-Modpack-Issues#14420)
+
 ## [26.1.2.38]
 
 ### Fixed

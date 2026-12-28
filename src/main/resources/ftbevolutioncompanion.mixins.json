@@ -141,6 +141,7 @@
     "compat.mahoutsukai.MahoujinCustomCatalystMixin",
     "compat.mahoutsukai.MahoujinRecipeRegistrarMixin",
     "compat.mahoutsukai.SpellPageRecipeMixin",
+    "compat.mahoutsukai.StrengtheningUnbreakableMixin",
     "compat.mffs.RemoteControllerUntrackedChunkMixin",
     "compat.naturalsizes.NaturalSizesSpawnHealthMixin",
     "compat.nautec.AtlanteanRifleGunneryMixin",
